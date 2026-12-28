@@ -1,0 +1,43 @@
+a.navbar-brand {
+    font-size: 30px;
+    color: rgb(17, 17, 16);
+    font-weight: 700;
+  }
+  .navbar-brand:hover {
+    color: rgb(173, 168, 158);
+  }
+  .navbar {
+    background: #fcfcfc;
+    height: 70px;
+ 
+  
+ 
+  }
+  .highlight {
+    color: rgb(12, 12, 12);
+    font-family:Courier New;
+  }
+  .btn-border-primary {
+    border: 2px solid #555;
+    margin: 0 10px;
+    color: rgb(17, 17, 17);
+  }
+  
+  .logo {
+    width: 7%;
+    height: 50%;
+    object-fit: cover;
+  }
+  .size{
+    height: 40px;
+  }
+  .width{
+    width: 30vw;
+  }
+  button:hover {
+   background: rgb(6, 8, 8) !important;
+   color: #fff;
+    /* border: solid rgb(238, 223, 91) 1px; */
+
+  }
+ 

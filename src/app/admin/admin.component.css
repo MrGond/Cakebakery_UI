@@ -1,0 +1,11 @@
+.btn-border-primary {
+    border: 2px solid #555;
+    margin: 0 10px;
+  }
+  button:hover {
+    background: rgb(6, 8, 8) !important;
+    color: #fff;
+     /* border: solid rgb(238, 223, 91) 1px; */
+ 
+   }
+  

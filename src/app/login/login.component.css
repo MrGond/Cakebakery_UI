@@ -1,0 +1,35 @@
+
+.containers{
+display: flex;
+justify-content: center;
+}
+.login-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px;
+    flex-direction: column;
+    background: rgb(218, 236, 196);
+    padding: 50px;
+    width: 40vw;
+
+    /* border: 0.5px solid black; */
+  }
+  .login-section form {
+    width: 70%;
+  }
+  .login-section form input {
+    margin: 20px 0;
+  }
+  .login-section form button {
+    margin: 10px;
+    border: solid rgb(119, 115, 115) 1px;
+  }
+  .login-section form button:hover{
+   background: rgb(214, 214, 236);
+  }
+  .form-text{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
